@@ -1,0 +1,58 @@
+body{
+    background-color: black;
+}
+
+.cardProduct {
+  display: flex;
+  flex-wrap: wrap;      
+  align-items: center; 
+  justify-content: space-between; 
+  background-color: black;
+  gap: 20px;             
+}
+
+.card {
+  width: 200px;
+  min-height: 70px;
+  background-color: white;
+  border: 1px solid black;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover{
+    transform: scale(1.05);
+    transition: 0.3 ease;
+}
+.card p{
+  overflow: hidden;
+}
+
+.card img {
+  width: 100%;
+  height: 200px; 
+  object-fit: contain; 
+}
+
+.card button {
+  background-color: blue; 
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px ;
+  margin: 0 15px 15px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+
+}
+
+
+
+
+
+
+
