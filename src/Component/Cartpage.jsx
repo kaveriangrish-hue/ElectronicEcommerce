@@ -1,7 +1,7 @@
 import { useContext } from "react";
 import { CartContext } from "../Component/Cart";
 
-import "../CartPage.css";
+import "../Cartpage.css";
 
 function CartPage() {
   const { cart, removeFromCart, subTotal, totalAmount, totalSaved } = useContext(CartContext);
