@@ -1,10 +1,34 @@
 import { useContext } from "react";
+import { useState } from "react";
 import { CartContext } from "../Component/Cart";
 
 import "../Cartpage.css";
 
 function CartPage() {
   const { cart, removeFromCart, subTotal, totalAmount, totalSaved } = useContext(CartContext);
+
+  const [address, setAddress] = useState({
+    name: "",
+    phone: "",
+    street: "",
+    city: "",
+    pincode: ""
+  });
+
+  const handleChange = (e) => {
+    setAddress({ ...address, [e.target.name]: e.target.value });
+  };
+
+  const handleOrder = () => {
+    if (!address.name || !address.phone || !address.street || !address.city || !address.pincode) {
+      alert("Please fill delivery address");
+      return;
+    }
+
+    alert("Order placed successfully!");
+    console.log("Address:", address);
+  };
+
 
   return (
     <div className="cartSection">
@@ -34,6 +58,47 @@ function CartPage() {
             <hr />
 
             <h2>Total Amount: ₹{totalAmount}</h2>
+          </div>
+
+          <div className="address-form">
+            <h3>Delivery Address</h3>
+
+            <input
+              type="text"
+              name="name"
+              placeholder="Full Name"
+              onChange={handleChange}
+            />
+
+            <input
+              type="text"
+              name="phone"
+              placeholder="Phone Number"
+              onChange={handleChange}
+            />
+
+            <input
+              type="text"
+              name="street"
+              placeholder="Street Address"
+              onChange={handleChange}
+            />
+
+            <input
+              type="text"
+              name="city"
+              placeholder="City"
+              onChange={handleChange}
+            />
+
+            <input
+              type="text"
+              name="pincode"
+              placeholder="Pincode"
+              onChange={handleChange}
+            />
+
+            <button onClick={handleOrder}>Place Order</button>
           </div>
         </div>
       )}

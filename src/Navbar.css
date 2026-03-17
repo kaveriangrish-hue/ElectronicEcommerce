@@ -1,72 +1,89 @@
 /* Reset */
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
 }
 
-
-
-/* Navbar Container */
-.navbar {
-  width: 100%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 30px 8%;   
-  background-color: black;
-  position: sticky;
-  top: 0;
-  left: 0;
-  border-bottom: 2px solid white;
-  z-index: 1000;
-  
+/* Navbar */
+.navbar{
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:25px 8%;
+  background:black;
+  position:sticky;
+  top:0;
+  border-bottom:2px solid white;
+  z-index:1000;
 }
 
 /* Logo */
-.logo {
-  font-size: 24px;
-  font-weight: bold;
-  letter-spacing: 1px;
-  cursor: pointer;
-  color: #00f2fe;
-  transition: 0.3s ease;
-}
-
-.logo:hover {
-  color: #4facfe;
-  transform: scale(1.05);
+.logo{
+  font-size:24px;
+  font-weight:bold;
+  cursor:pointer;
+  color:#00f2fe;
 }
 
 /* Nav Links */
-.nav-links {
-  display: flex;
-  gap: 30px;
+.nav-links{
+  display:flex;
+  gap:30px;
+  align-items:center;
 }
 
 .nav-links button{
-  border: none;
-  background-color: transparent;
-  color: white;
-  font-weight: 800;
-  cursor: pointer;
+  border:none;
+  background:transparent;
+  color:white;
+  font-weight:800;
+  cursor:pointer;
+  padding:8px 12px;
 }
 
 .nav-links button:hover{
-  background-color: #00f2fe;;
+  background:#00f2fe;
+  color:black;
 }
 
-
-
-/* Responsive Design */
-@media (max-width: 768px) {
-  .nav-links {
-    gap: 15px;
-  }
-
-  .logo {
-    font-size: 20px;
-  }
+/* Cart Button */
+.cart-btn{
+  border:1px solid white;
+  padding:6px 12px;
 }
 
-  
+/* Hamburger */
+.menu-icon{
+  font-size:28px;
+  color:white;
+  cursor:pointer;
+  display:none;
+}
+
+/* -------- MOBILE -------- */
+
+@media (max-width:768px){
+
+  .menu-icon{
+    display:block;
+  }
+
+  .nav-links{
+    position:absolute;
+    top:80px;
+    left:0;
+    width:100%;
+    background:black;
+    flex-direction:column;
+    gap:20px;
+    padding:20px 0;
+    display:none;
+  }
+
+  .nav-links.active{
+    display:flex;
+  }
+
+}

@@ -105,6 +105,68 @@ body {
   color: #007bff;
 }
 
+/* -------- LAPTOP -------- */
+@media (max-width: 1200px) {
+  .card {
+    width: calc(25% - 20px);   /* 4 cards */
+  }
+}
+
+
+/* -------- TABLET -------- */
+@media (max-width: 992px) {
+  .card {
+    width: calc(33.33% - 20px);  /* 3 cards */
+  }
+
+  .card img {
+    height: 160px;
+  }
+}
+
+
+/* -------- SMALL TABLET -------- */
+@media (max-width: 768px) {
+  .card {
+    width: calc(50% - 20px);   /* 2 cards */
+  }
+
+  .card img {
+    height: 150px;
+  }
+
+  .card h3 {
+    font-size: 15px;
+  }
+
+  .card p {
+    font-size: 12px;
+  }
+}
+
+
+/* -------- MOBILE -------- */
+@media (max-width: 480px) {
+
+  .cardProduct {
+    padding: 15px;
+    gap: 15px;
+  }
+
+  .card {
+    width: 100%;   /* 1 card per row */
+  }
+
+  .card img {
+    height: 200px;
+  }
+
+  .card button {
+    padding: 8px;
+    font-size: 13px;
+  }
+}
+
 
 
 
@@ -154,5 +216,38 @@ body {
 
 .card1 button:hover {
   background-color: #0056b3;
+}
+
+@media (max-width: 992px) {
+
+  .card1 {
+    max-width: 200px;
+  }
+
+  .card1 img {
+    height: 130px;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .card1 {
+    max-width: 100%;
+  }
+
+  .card1 img {
+    height: 180px;
+  }
+
+  .card1 h3 {
+    font-size: 16px;
+  }
+
+  .card1 button {
+    font-size: 13px;
+    padding: 8px 14px;
+  }
+
 }
 
